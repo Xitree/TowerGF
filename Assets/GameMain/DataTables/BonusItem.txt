@@ -1,0 +1,12 @@
+#	动态加载资源配置表			
+#	Id		Name	Icon
+#	int		string	string
+#	配置编号	策划备注	物体名字	资源Icon
+	1	金币	金币	Assets/GUI PRO Kit - Casual Game/ResourcesData/Sprite/Demo/Demo_Icon_ItemIcons(Original)/Icon_Gold
+	2	钻石	钻石	Assets/GUI PRO Kit - Casual Game/ResourcesData/Sprite/Demo/Demo_Icon_ItemIcons(Original)/Icon_Gem01_Purple
+	3	四叶草	四叶草	Assets/GUI PRO Kit - Casual Game/ResourcesData/Sprite/Demo/Demo_Icon_ItemIcons(Original)/Icon_Clover
+	4	拳击手套	拳击手套	Assets/GUI PRO Kit - Casual Game/ResourcesData/Sprite/Demo/Demo_Icon_ItemIcons(Original)/Icon_Boxing Gloves
+	5	火箭	火箭	Assets/GUI PRO Kit - Casual Game/ResourcesData/Sprite/Demo/Demo_Icon_ItemIcons(Original)/Icon_Missile
+	6	金钥匙	金钥匙	Assets/GUI PRO Kit - Casual Game/ResourcesData/Sprite/Demo/Demo_Icon_ItemIcons(Original)/Icon_Key_Gold
+	7	电力	电力	Assets/GUI PRO Kit - Casual Game/ResourcesData/Sprite/Demo/Demo_Icon_ItemIcons(Original)/Icon_Energy_Yellow
+	8	能量棒	能量棒	Assets/GUI PRO Kit - Casual Game/ResourcesData/Sprite/Demo/Demo_Icon_ItemIcons(Original)/Icon_Booster
